@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+coverage/
+reports/
+*.tgz
+
+# Do not commit local MCP client config with real credentials.
+.mcp.json
+claude_desktop_config.json

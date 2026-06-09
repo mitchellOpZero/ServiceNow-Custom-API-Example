@@ -1,0 +1,35 @@
+{
+  "name": "servicenow-custom-api-example",
+  "version": "0.1.0",
+  "description": "Barebones example of calling a custom ServiceNow API from MCP or Connector.fetch instead of direct Table API access.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "servicenow-custom-api-example": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "servicenow",
+    "mcp",
+    "model-context-protocol",
+    "scripted-rest-api",
+    "connector-fetch",
+    "gliderecord",
+    "ai-governance"
+  ],
+  "author": "OperatorZero",
+  "license": "MIT"
+}
